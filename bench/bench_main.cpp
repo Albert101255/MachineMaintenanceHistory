@@ -255,11 +255,11 @@ void runForSize(int n) {
     size_t sllBackTemp = sizeof(const SinglyNode*) * static_cast<size_t>(n);
     std::cout << std::string(62, '-') << "\n";
     std::cout << "Memory (nodes only): Doubly = " << dllBytes
-              << " bytes (" << (dllBytes / 1024.0) << " KiB)"
+              << " bytes (" << (static_cast<double>(dllBytes) / 1024.0) << " KiB)"
               << " | Singly = " << sllBytes
-              << " bytes (" << (sllBytes / 1024.0) << " KiB)\n";
+              << " bytes (" << (static_cast<double>(sllBytes) / 1024.0) << " KiB)\n";
     std::cout << "Extra temp memory for Singly backward traversal: "
-              << sllBackTemp << " bytes (" << (sllBackTemp / 1024.0) << " KiB)\n";
+              << sllBackTemp << " bytes (" << (static_cast<double>(sllBackTemp) / 1024.0) << " KiB)\n";
 
     delete[] recentOffsets;
     delete[] oldOffsets;
