@@ -1,0 +1,31 @@
+machine_id,date,category,fault,technician,parts,downtime_hours,cost_rupees
+M001,2026-01-10,Preventive,None,Arjun Nair,Oil filter; Coolant,1.5,1800.00
+M001,2026-02-05,Breakdown,Bearing seizure,Priya Menon,Ball bearing; Grease,6.0,9500.00
+M001,2026-03-01,Inspection,None,Karthik Rao,None,0.5,400.00
+M001,2026-03-20,Breakdown,Belt snapped,Arjun Nair,V-belt,3.5,3200.00
+M001,2026-05-05,Breakdown,Motor overheating,Priya Menon,Cooling fan; Thermal paste,5.0,7800.00
+M001,2026-02-05,Inspection,Post-repair check,Karthik Rao,None,0.5,300.00
+M002,2026-01-01,Breakdown,Hydraulic leak,Deepak Verma,O-ring; Hydraulic hose,4.0,5600.00
+M002,2026-02-15,Breakdown,Pressure valve stuck,Deepak Verma,Relief valve,3.0,4900.00
+M002,2026-04-01,Breakdown,Seal failure,Sneha Iyer,Oil seal; Gasket,4.5,6100.00
+M003,2026-01-01,Breakdown,Sensor drift,Sneha Iyer,Proximity sensor,2.0,2700.00
+M003,2026-02-15,Breakdown,Cable short,Vikram Patel,Wiring harness,3.5,4100.00
+M003,2026-04-02,Breakdown,Encoder fault,Vikram Patel,Rotary encoder,5.0,8400.00
+M004,2025-11-12,Preventive,None,Rohan Das,Air filter; Lubricant,1.0,1200.00
+M004,2026-04-18,Inspection,None,Meera Joshi,None,0.5,500.00
+M005,2026-02-28,Breakdown,Spindle vibration,Anil Kumar,Spindle bearing,7.0,12500.00
+M005,2026-06-14,Preventive,None,Anil Kumar,Grease cartridge,1.5,1400.00
+M008,2026-03-03,Inspection,None,Divya Reddy,None,0.75,600.00
+M010,2025-12-20,Breakdown,Coolant pump jam,Sanjay Gupta,Impeller; Seal,4.0,5200.00
+M010,2026-01-05,Breakdown,Switch failure,Sanjay Gupta,Limit switch,2.0,2100.00
+M010,2026-02-01,Breakdown,Relay burnout,Priya Menon,Relay 24V,2.5,1950.00
+M012,2026-07-07,Preventive,None,Arjun Nair,Hydraulic oil,2.0,3100.00
+M015,2026-08-19,Inspection,None,Karthik Rao,None,0.5,450.00
+M020,2026-09-02,Breakdown,Gearbox noise,Deepak Verma,Gear set; Oil seal,8.0,18900.00
+M025,2026-04-10,Preventive,None,Meera Joshi,Drive belt,1.5,2200.00
+M030,2026-05-22,Breakdown,Control board fault,Vikram Patel,PCB module,6.5,15400.00
+M042,2026-10-01,Inspection,None,Rohan Das,None,0.5,400.00
+M050,2026-06-30,Preventive,None,Divya Reddy,Filter kit; O-ring,2.0,2800.00
+M075,2026-08-12,Breakdown,Pneumatic leak,Anil Kumar,Solenoid valve,3.0,4600.00
+M099,2026-11-05,Inspection,None,Sneha Iyer,None,0.5,500.00
+M100,2026-11-20,Preventive,None,Sanjay Gupta,Lubricant; Wipe kit,1.0,950.00
