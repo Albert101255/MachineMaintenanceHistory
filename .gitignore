@@ -1,0 +1,10 @@
+# Compiled objects and executables
+*.o
+tests/test_runner
+bench/bench_runner
+bench/bench
+maintenance_app
+
+# Generated reports
+reports/*
+!reports/.gitkeep
