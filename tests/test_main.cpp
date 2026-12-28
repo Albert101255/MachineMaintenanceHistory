@@ -577,11 +577,18 @@ void testManagerAndCsv() {
     MaintenanceManager sampleMgr;
     std::ostringstream sampleErr;
     assert(sampleMgr.loadFromCsv("data/sample_records.csv", loaded, skipped, sampleErr));
-    assert(loaded == 30);
+    assert(loaded == 213);
     assert(skipped == 0);
+    for (int i = 0; i < NUM_MACHINES; ++i) {
+        std::string mid = MaintenanceManager::indexToMachineId(i);
+        assert(sampleMgr.getMachineTotals(mid, t, err) && t.recordCount > 0);
+    }
     assert(sampleMgr.getMachineTotals("M002", t, err) && t.frequentBreakdown);
     assert(sampleMgr.getMachineTotals("M003", t, err) && !t.frequentBreakdown);
     assert(sampleMgr.getMachineTotals("M010", t, err) && t.frequentBreakdown);
+    assert(sampleMgr.getMachineTotals("M025", t, err) && t.frequentBreakdown);
+    assert(sampleMgr.getMachineTotals("M050", t, err) && t.frequentBreakdown);
+    assert(sampleMgr.getMachineTotals("M075", t, err) && t.frequentBreakdown);
 
     assert(sampleMgr.writeMaintenanceHistoryReport("reports/maintenance_history.txt", err));
     assert(sampleMgr.writeCostReport("reports/cost_report.txt", err));
@@ -599,6 +606,6 @@ int main() {
     testStress100k();
     testSinglyList();
     testManagerAndCsv();
-    std::cout << "All Phase 4 tests passed.\n";
+    std::cout << "All tests passed.\n";
     return 0;
 }

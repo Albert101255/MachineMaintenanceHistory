@@ -47,7 +47,12 @@ void navigateMachine(const MaintenanceManager& manager) {
     std::cout << "\nShowing latest record:\n  " << formatRecord(curr->data) << "\n";
 
     while (true) {
-        std::string cmd = trim(promptLine("[N]ext, [P]revious, [L]atest, [Q]uit: "));
+        std::string rawCmd = promptLine("[N]ext, [P]revious, [L]atest, [Q]uit: ");
+        if (!std::cin) {
+            std::cout << "\n";
+            break;
+        }
+        std::string cmd = trim(rawCmd);
         if (cmd.empty()) {
             continue;
         }

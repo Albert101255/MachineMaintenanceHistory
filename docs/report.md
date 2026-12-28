@@ -158,7 +158,7 @@ All tests live in `tests/test_main.cpp` using `<cassert>` only and cover:
 - Forward and backward pointer invariants after every change
 - Frequent breakdowns: exact **90-day** span (counts) and **91-day** span (does not count), non-breakdowns ignored, multiple clusters
 - `SinglyLinkedList` parity suite (same edge cases + `forEachBackward`)
-- `MaintenanceManager`, CSV bad-row skipping (wrong column counts and invalid values), `data/sample_records.csv` (30 loaded, 0 skipped), and report generation
+- `MaintenanceManager`, CSV bad-row skipping (wrong column counts and invalid values), `data/sample_records.csv` (213 loaded, 0 skipped across all 100 machines), and report generation
 - Stress test with **100,000 records** on both lists
 
 Actual `make test` output:
@@ -170,7 +170,7 @@ Actual `make test` output:
 [PASS] Stress test with 100000 records
 [PASS] Singly linked list tests (including 90/91-day boundary and 100k stress test)
 [PASS] Manager, CSV bad-row handling, sample CSV, and report tests
-All Phase 4 tests passed.
+All tests passed.
 ```
 
 ---
@@ -182,51 +182,53 @@ Measured with `bench/bench_main.cpp` using `std::chrono::steady_clock`, fixed se
 - `sizeof(DoublyNode) = 208 bytes`
 - `sizeof(SinglyNode) = 200 bytes`
 
+> **Memory note:** All memory figures below are `sizeof(node) * N` only, **excluding any heap allocations made by `std::string` fields** (e.g., for longer strings beyond Small String Optimization).
+
 ### N = 1,000 records
 | Operation | Doubly (ms) | Singly (ms) |
 |---|---:|---:|
-| Append (N records) | 0.1434 | 0.0899 |
-| Insert recent backdated (200×) | 0.0440 | 1.0195 |
-| Insert old backdated (200×) | 1.0869 | 0.0456 |
-| Delete by record ID (200×) | 0.4444 | 0.4708 |
-| Latest lookup (100,000×) | 4.6378 | 4.3767 |
-| Forward traversal (N) | 0.0369 | 0.0326 |
-| Backward traversal (N) | 0.0119 | 0.0140 |
+| Append (N records) | 0.0969 | 0.0897 |
+| Insert recent backdated (200×) | 0.0444 | 1.0009 |
+| Insert old backdated (200×) | 1.0725 | 0.0488 |
+| Delete by record ID (200×) | 0.4435 | 0.4464 |
+| Latest lookup (100,000×) | 4.4210 | 4.2387 |
+| Forward traversal (N) | 0.0315 | 0.0288 |
+| Backward traversal (N) | 0.0093 | 0.0102 |
 
-Memory (nodes only): Doubly = `208,000` bytes (`203.1250 KiB`), Singly = `200,000` bytes (`195.3125 KiB`). Temp array for Singly backward traversal: `8,000` bytes (`7.8125 KiB`).
+Memory (`sizeof(node)` only, excluding `std::string` heap): Doubly = `208,000` bytes (`203.1250 KiB`), Singly = `200,000` bytes (`195.3125 KiB`). Temp array for Singly backward traversal: `8,000` bytes (`7.8125 KiB`).
 
 ### N = 10,000 records
 | Operation | Doubly (ms) | Singly (ms) |
 |---|---:|---:|
-| Append (N records) | 1.0585 | 1.4661 |
-| Insert recent backdated (200×) | 0.2575 | 17.6680 |
-| Insert old backdated (200×) | 19.9569 | 0.2854 |
-| Delete by record ID (200×) | 9.8156 | 9.9319 |
-| Latest lookup (100,000×) | 4.3500 | 4.2054 |
-| Forward traversal (N) | 0.3857 | 0.3026 |
-| Backward traversal (N) | 0.2389 | 0.4559 |
+| Append (N records) | 1.9907 | 1.8477 |
+| Insert recent backdated (200×) | 0.3067 | 60.0704 |
+| Insert old backdated (200×) | 71.7831 | 0.4188 |
+| Delete by record ID (200×) | 34.2162 | 25.9981 |
+| Latest lookup (100,000×) | 7.2919 | 7.3647 |
+| Forward traversal (N) | 0.6223 | 0.4839 |
+| Backward traversal (N) | 0.3073 | 0.6955 |
 
-Memory (nodes only): Doubly = `2,080,000` bytes (`2031.2500 KiB`), Singly = `2,000,000` bytes (`1953.1250 KiB`). Temp array for Singly backward traversal: `80,000` bytes (`78.1250 KiB`).
+Memory (`sizeof(node)` only, excluding `std::string` heap): Doubly = `2,080,000` bytes (`2031.2500 KiB`), Singly = `2,000,000` bytes (`1953.1250 KiB`). Temp array for Singly backward traversal: `80,000` bytes (`78.1250 KiB`).
 
 ### N = 100,000 records
 | Operation | Doubly (ms) | Singly (ms) |
 |---|---:|---:|
-| Append (N records) | 11.4316 | 11.1863 |
-| Insert recent backdated (200×) | 2.9608 | 399.9502 |
-| Insert old backdated (200×) | 448.1500 | 3.1419 |
-| Delete by record ID (200×) | 268.8574 | 283.5849 |
-| Latest lookup (100,000×) | 4.1106 | 4.3317 |
-| Forward traversal (N) | 3.1663 | 2.9531 |
-| Backward traversal (N) | 2.4273 | 4.7522 |
+| Append (N records) | 12.3182 | 13.3060 |
+| Insert recent backdated (200×) | 4.0930 | 553.5635 |
+| Insert old backdated (200×) | 573.6194 | 3.8890 |
+| Delete by record ID (200×) | 343.3033 | 333.4321 |
+| Latest lookup (100,000×) | 6.5660 | 5.7806 |
+| Forward traversal (N) | 3.2120 | 4.2876 |
+| Backward traversal (N) | 2.5726 | 4.8184 |
 
-Memory (nodes only): Doubly = `20,800,000` bytes (`20312.5000 KiB`), Singly = `20,000,000` bytes (`19531.2500 KiB`). Temp array for Singly backward traversal: `800,000` bytes (`781.2500 KiB`).
+Memory (`sizeof(node)` only, excluding `std::string` heap): Doubly = `20,800,000` bytes (`20312.5000 KiB`), Singly = `20,000,000` bytes (`19531.2500 KiB`). Temp array for Singly backward traversal: `800,000` bytes (`781.2500 KiB`).
 
 ### Analysis
-- **Recent backdated inserts (newest 5%)**: At `N = 100,000`, Doubly is **~135× faster** (`2.9608 ms` vs `399.9502 ms`) because searching backward from `tail_` finds the slot almost immediately.
-- **Old backdated inserts (oldest 5%)**: At `N = 100,000`, Singly is **~142× faster** (`3.1419 ms` vs `448.1500 ms`) because it searches forward from `head_`.
-- **Backward traversal**: At `N = 100,000`, Doubly is **~2× faster** (`2.4273 ms` vs `4.7522 ms`) and uses **0 bytes** of extra memory, while Singly allocates and frees `781.25 KiB`.
-- **Where Doubly has no advantage**: Append, delete by record ID, latest lookup, and forward traversal perform nearly identically on both lists, and Doubly pays **+8 bytes per node** (~4% extra memory) for the `prev` pointer.
-- **Constant-time latest lookup**: `100,000` calls to `getLatest()` stay around `~4.1–4.6 ms` across all three sizes, confirming **O(1)** behavior.
+- **Recent backdated inserts (newest 5%)**: At `N = 100,000`, Doubly is **~135× faster** (`4.0930 ms` vs `553.5635 ms`) because searching backward from `tail_` finds the slot almost immediately.
+- **Old backdated inserts (oldest 5%)**: At `N = 100,000`, Singly is **~147× faster** (`3.8890 ms` vs `573.6194 ms`) because it searches forward from `head_`.
+- **Backward traversal**: At `N = 100,000`, Doubly is **~1.9× faster** (`2.5726 ms` vs `4.8184 ms`) and uses **0 bytes** of extra memory, while Singly allocates and frees `781.25 KiB`.
+- **Where Doubly has no advantage**: Append, delete by record ID, latest lookup, and forward traversal perform comparably on both lists, and Doubly pays **+8 bytes per node** (~4% extra node memory, excluding `std::string` heap) for the `prev` pointer.
+- **Constant-time latest lookup**: `100,000` calls to `getLatest()` stay within `~4.2–7.4 ms` across all three sizes, confirming **O(1)** behavior.
 
 ---
 

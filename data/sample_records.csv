@@ -11,21 +11,204 @@ M002,2026-04-01,Breakdown,Seal failure,Sneha Iyer,Oil seal; Gasket,4.5,6100.00
 M003,2026-01-01,Breakdown,Sensor drift,Sneha Iyer,Proximity sensor,2.0,2700.00
 M003,2026-02-15,Breakdown,Cable short,Vikram Patel,Wiring harness,3.5,4100.00
 M003,2026-04-02,Breakdown,Encoder fault,Vikram Patel,Rotary encoder,5.0,8400.00
-M004,2025-11-12,Preventive,None,Rohan Das,Air filter; Lubricant,1.0,1200.00
-M004,2026-04-18,Inspection,None,Meera Joshi,None,0.5,500.00
-M005,2026-02-28,Breakdown,Spindle vibration,Anil Kumar,Spindle bearing,7.0,12500.00
-M005,2026-06-14,Preventive,None,Anil Kumar,Grease cartridge,1.5,1400.00
-M008,2026-03-03,Inspection,None,Divya Reddy,None,0.75,600.00
 M010,2025-12-20,Breakdown,Coolant pump jam,Sanjay Gupta,Impeller; Seal,4.0,5200.00
 M010,2026-01-05,Breakdown,Switch failure,Sanjay Gupta,Limit switch,2.0,2100.00
 M010,2026-02-01,Breakdown,Relay burnout,Priya Menon,Relay 24V,2.5,1950.00
-M012,2026-07-07,Preventive,None,Arjun Nair,Hydraulic oil,2.0,3100.00
-M015,2026-08-19,Inspection,None,Karthik Rao,None,0.5,450.00
-M020,2026-09-02,Breakdown,Gearbox noise,Deepak Verma,Gear set; Oil seal,8.0,18900.00
-M025,2026-04-10,Preventive,None,Meera Joshi,Drive belt,1.5,2200.00
-M030,2026-05-22,Breakdown,Control board fault,Vikram Patel,PCB module,6.5,15400.00
-M042,2026-10-01,Inspection,None,Rohan Das,None,0.5,400.00
-M050,2026-06-30,Preventive,None,Divya Reddy,Filter kit; O-ring,2.0,2800.00
-M075,2026-08-12,Breakdown,Pneumatic leak,Anil Kumar,Solenoid valve,3.0,4600.00
-M099,2026-11-05,Inspection,None,Sneha Iyer,None,0.5,500.00
-M100,2026-11-20,Preventive,None,Sanjay Gupta,Lubricant; Wipe kit,1.0,950.00
+M004,2025-11-13,Preventive,None,Sneha Iyer,Hydraulic oil,1.50,2300.00
+M004,2026-01-01,Preventive,None,Meera Joshi,Lubricant; Wipe kit,1.00,2300.00
+M005,2025-11-16,Inspection,None,Vikram Patel,None,0.50,350.00
+M005,2026-01-05,Preventive,None,Anil Kumar,Bearing grease; Seal kit,1.50,1100.00
+M006,2025-11-19,Preventive,None,Rohan Das,Lubricant; Wipe kit,1.00,3000.00
+M006,2026-01-09,Breakdown,Conveyor jam,Divya Reddy,Drive belt; Roller,2.00,11200.00
+M007,2025-11-22,Inspection,None,Meera Joshi,None,0.50,450.00
+M007,2026-01-13,Preventive,None,Sanjay Gupta,Air filter; Lubricant,2.50,1700.00
+M008,2025-11-25,Preventive,None,Anil Kumar,Oil filter; Coolant,2.00,1250.00
+M008,2026-01-17,Preventive,None,Kavita Sharma,Grease cartridge,1.00,2000.00
+M009,2025-11-28,Inspection,None,Divya Reddy,None,0.50,550.00
+M009,2026-01-21,Breakdown,Thermal shutdown,Arjun Nair,Thermal sensor; Fan,4.25,3950.00
+M011,2025-12-04,Inspection,None,Kavita Sharma,None,0.50,400.00
+M011,2026-01-29,Preventive,None,Karthik Rao,Filter kit; O-ring,2.50,1400.00
+M012,2025-12-07,Preventive,None,Arjun Nair,Hydraulic oil,1.00,2650.00
+M012,2026-02-02,Breakdown,Control board fault,Deepak Verma,PCB module,2.00,8300.00
+M013,2025-12-10,Inspection,None,Priya Menon,None,0.50,500.00
+M013,2026-02-06,Preventive,None,Sneha Iyer,Bearing grease; Seal kit,1.50,2000.00
+M014,2025-12-13,Preventive,None,Karthik Rao,Lubricant; Wipe kit,2.00,900.00
+M014,2026-02-10,Preventive,None,Vikram Patel,Oil filter; Coolant,2.00,2300.00
+M015,2025-12-16,Inspection,None,Deepak Verma,None,0.50,350.00
+M015,2026-02-14,Breakdown,Servo alarm,Rohan Das,Encoder cable,4.25,12650.00
+M016,2025-12-19,Preventive,None,Sneha Iyer,Oil filter; Coolant,1.50,1600.00
+M016,2026-02-18,Preventive,None,Meera Joshi,Grease cartridge,1.00,1400.00
+M017,2025-12-22,Inspection,None,Vikram Patel,None,0.50,450.00
+M017,2026-02-22,Preventive,None,Anil Kumar,Drive belt,1.50,1700.00
+M018,2025-12-25,Preventive,None,Rohan Das,Grease cartridge,1.00,2300.00
+M018,2026-02-26,Breakdown,Oil pressure drop,Divya Reddy,Oil pump; Gasket,2.00,5400.00
+M019,2025-12-28,Inspection,None,Meera Joshi,None,0.50,550.00
+M019,2026-03-02,Preventive,None,Sanjay Gupta,Filter kit; O-ring,2.50,2300.00
+M020,2025-12-31,Preventive,None,Anil Kumar,Hydraulic oil,2.00,3000.00
+M020,2026-03-06,Preventive,None,Kavita Sharma,Lubricant; Wipe kit,1.00,1100.00
+M021,2026-01-03,Inspection,None,Divya Reddy,None,0.50,400.00
+M021,2026-03-10,Breakdown,Pneumatic leak,Arjun Nair,Solenoid valve; O-ring,4.25,9750.00
+M022,2026-01-06,Preventive,None,Sanjay Gupta,Lubricant; Wipe kit,1.50,1250.00
+M022,2026-03-14,Preventive,None,Priya Menon,Oil filter; Coolant,2.00,1700.00
+M023,2026-01-09,Inspection,None,Kavita Sharma,None,0.50,500.00
+M023,2026-03-18,Preventive,None,Karthik Rao,Air filter; Lubricant,2.50,2000.00
+M024,2026-01-12,Preventive,None,Arjun Nair,Oil filter; Coolant,1.00,1950.00
+M024,2026-03-22,Breakdown,Coolant leak,Deepak Verma,Hose clamp; Coolant hose,2.00,2500.00
+M025,2026-01-15,Inspection,None,Priya Menon,None,0.50,350.00
+M025,2026-03-26,Breakdown,Servo alarm,Sneha Iyer,Encoder cable,2.75,3950.00
+M025,2026-04-15,Breakdown,Conveyor jam,Priya Menon,Drive belt; Roller,3.50,4800.00
+M025,2026-05-15,Breakdown,Overcurrent trip,Sneha Iyer,Contactor; Fuse,4.00,6200.00
+M026,2026-01-18,Preventive,None,Karthik Rao,Grease cartridge,2.00,2650.00
+M026,2026-03-30,Preventive,None,Vikram Patel,Hydraulic oil,2.00,1400.00
+M027,2026-01-21,Inspection,None,Deepak Verma,None,0.50,450.00
+M027,2026-04-03,Breakdown,Overcurrent trip,Rohan Das,Contactor; Fuse,4.25,6850.00
+M028,2026-01-24,Preventive,None,Sneha Iyer,Hydraulic oil,1.50,900.00
+M028,2026-04-07,Preventive,None,Meera Joshi,Lubricant; Wipe kit,1.00,2000.00
+M029,2026-01-27,Inspection,None,Vikram Patel,None,0.50,550.00
+M029,2026-04-11,Preventive,None,Anil Kumar,Bearing grease; Seal kit,1.50,2300.00
+M030,2026-01-30,Preventive,None,Rohan Das,Lubricant; Wipe kit,1.00,1600.00
+M030,2026-04-15,Breakdown,Spindle vibration,Divya Reddy,Spindle bearing; Grease,2.00,11200.00
+M031,2026-02-02,Inspection,None,Meera Joshi,None,0.50,400.00
+M031,2026-04-19,Preventive,None,Sanjay Gupta,Air filter; Lubricant,2.50,1400.00
+M032,2026-02-05,Preventive,None,Anil Kumar,Oil filter; Coolant,2.00,2300.00
+M032,2026-04-23,Preventive,None,Kavita Sharma,Grease cartridge,1.00,1700.00
+M033,2026-02-08,Inspection,None,Divya Reddy,None,0.50,500.00
+M033,2026-04-27,Breakdown,Gearbox noise,Arjun Nair,Gear set; Oil seal,4.25,3950.00
+M034,2026-02-11,Preventive,None,Sanjay Gupta,Grease cartridge,1.50,3000.00
+M034,2026-05-01,Preventive,None,Priya Menon,Hydraulic oil,2.00,2300.00
+M035,2026-02-14,Inspection,None,Kavita Sharma,None,0.50,350.00
+M035,2026-05-05,Preventive,None,Karthik Rao,Filter kit; O-ring,2.50,1100.00
+M036,2026-02-17,Preventive,None,Arjun Nair,Hydraulic oil,1.00,1250.00
+M036,2026-05-09,Breakdown,Conveyor jam,Deepak Verma,Drive belt; Roller,2.00,8300.00
+M037,2026-02-20,Inspection,None,Priya Menon,None,0.50,450.00
+M037,2026-05-13,Preventive,None,Sneha Iyer,Bearing grease; Seal kit,1.50,1700.00
+M038,2026-02-23,Preventive,None,Karthik Rao,Lubricant; Wipe kit,2.00,1950.00
+M038,2026-05-17,Preventive,None,Vikram Patel,Oil filter; Coolant,2.00,2000.00
+M039,2026-02-26,Inspection,None,Deepak Verma,None,0.50,550.00
+M039,2026-05-21,Breakdown,Thermal shutdown,Rohan Das,Thermal sensor; Fan,4.25,12650.00
+M040,2026-03-01,Preventive,None,Sneha Iyer,Oil filter; Coolant,1.50,2650.00
+M040,2026-05-25,Preventive,None,Meera Joshi,Grease cartridge,1.00,1100.00
+M041,2026-03-04,Inspection,None,Vikram Patel,None,0.50,400.00
+M041,2026-05-29,Preventive,None,Anil Kumar,Drive belt,1.50,1400.00
+M042,2026-03-07,Preventive,None,Rohan Das,Grease cartridge,1.00,900.00
+M042,2026-06-02,Breakdown,Control board fault,Divya Reddy,PCB module,2.00,5400.00
+M043,2026-03-10,Inspection,None,Meera Joshi,None,0.50,500.00
+M043,2026-06-06,Preventive,None,Sanjay Gupta,Filter kit; O-ring,2.50,2000.00
+M044,2026-03-13,Preventive,None,Anil Kumar,Hydraulic oil,2.00,1600.00
+M044,2026-06-10,Preventive,None,Kavita Sharma,Lubricant; Wipe kit,1.00,2300.00
+M045,2026-03-16,Inspection,None,Divya Reddy,None,0.50,350.00
+M045,2026-06-14,Breakdown,Servo alarm,Arjun Nair,Encoder cable,4.25,9750.00
+M046,2026-03-19,Preventive,None,Sanjay Gupta,Lubricant; Wipe kit,1.50,2300.00
+M046,2026-06-18,Preventive,None,Priya Menon,Oil filter; Coolant,2.00,1400.00
+M047,2026-03-22,Inspection,None,Kavita Sharma,None,0.50,450.00
+M047,2026-06-22,Preventive,None,Karthik Rao,Air filter; Lubricant,2.50,1700.00
+M048,2026-03-25,Preventive,None,Arjun Nair,Oil filter; Coolant,1.00,3000.00
+M048,2026-06-26,Breakdown,Oil pressure drop,Deepak Verma,Oil pump; Gasket,2.00,2500.00
+M049,2026-03-28,Inspection,None,Priya Menon,None,0.50,550.00
+M049,2026-06-30,Preventive,None,Sneha Iyer,Drive belt,1.50,2300.00
+M050,2026-03-31,Preventive,None,Karthik Rao,Grease cartridge,2.00,1250.00
+M050,2026-07-04,Breakdown,Spindle vibration,Vikram Patel,Spindle bearing; Grease,3.50,5400.00
+M050,2026-07-24,Breakdown,Pneumatic leak,Karthik Rao,Solenoid valve; O-ring,3.50,4800.00
+M050,2026-08-23,Breakdown,Control board fault,Vikram Patel,PCB module,4.00,6200.00
+M051,2026-04-03,Inspection,None,Deepak Verma,None,0.50,400.00
+M051,2026-07-08,Breakdown,Pneumatic leak,Rohan Das,Solenoid valve; O-ring,4.25,6850.00
+M052,2026-04-06,Preventive,None,Sneha Iyer,Hydraulic oil,1.50,1950.00
+M052,2026-07-12,Preventive,None,Meera Joshi,Lubricant; Wipe kit,1.00,1700.00
+M053,2026-04-09,Inspection,None,Vikram Patel,None,0.50,500.00
+M053,2026-07-16,Preventive,None,Anil Kumar,Bearing grease; Seal kit,1.50,2000.00
+M054,2026-04-12,Preventive,None,Rohan Das,Lubricant; Wipe kit,1.00,2650.00
+M054,2026-07-20,Breakdown,Coolant leak,Divya Reddy,Hose clamp; Coolant hose,2.00,11200.00
+M055,2026-04-15,Inspection,None,Meera Joshi,None,0.50,350.00
+M055,2026-07-24,Preventive,None,Sanjay Gupta,Air filter; Lubricant,2.50,1100.00
+M056,2026-04-18,Preventive,None,Anil Kumar,Oil filter; Coolant,2.00,900.00
+M056,2026-07-28,Preventive,None,Kavita Sharma,Grease cartridge,1.00,1400.00
+M057,2026-04-21,Inspection,None,Divya Reddy,None,0.50,450.00
+M057,2026-08-01,Breakdown,Overcurrent trip,Arjun Nair,Contactor; Fuse,4.25,3950.00
+M058,2026-04-24,Preventive,None,Sanjay Gupta,Grease cartridge,1.50,1600.00
+M058,2026-08-05,Preventive,None,Priya Menon,Hydraulic oil,2.00,2000.00
+M059,2026-04-27,Inspection,None,Kavita Sharma,None,0.50,550.00
+M059,2026-08-09,Preventive,None,Karthik Rao,Filter kit; O-ring,2.50,2300.00
+M060,2026-04-30,Preventive,None,Arjun Nair,Hydraulic oil,1.00,2300.00
+M060,2026-06-14,Breakdown,Spindle vibration,Deepak Verma,Spindle bearing; Grease,2.00,8300.00
+M061,2026-05-03,Inspection,None,Priya Menon,None,0.50,400.00
+M061,2026-06-18,Preventive,None,Sneha Iyer,Bearing grease; Seal kit,1.50,1400.00
+M062,2026-05-06,Preventive,None,Karthik Rao,Lubricant; Wipe kit,2.00,3000.00
+M062,2026-06-22,Preventive,None,Vikram Patel,Oil filter; Coolant,2.00,1700.00
+M063,2026-05-09,Inspection,None,Deepak Verma,None,0.50,500.00
+M063,2026-06-26,Breakdown,Gearbox noise,Rohan Das,Gear set; Oil seal,4.25,12650.00
+M064,2026-05-12,Preventive,None,Sneha Iyer,Oil filter; Coolant,1.50,1250.00
+M064,2026-06-30,Preventive,None,Meera Joshi,Grease cartridge,1.00,2300.00
+M065,2026-05-15,Inspection,None,Vikram Patel,None,0.50,350.00
+M065,2026-07-04,Preventive,None,Anil Kumar,Drive belt,1.50,1100.00
+M066,2026-05-18,Preventive,None,Rohan Das,Grease cartridge,1.00,1950.00
+M066,2026-07-08,Breakdown,Conveyor jam,Divya Reddy,Drive belt; Roller,2.00,5400.00
+M067,2026-05-21,Inspection,None,Meera Joshi,None,0.50,450.00
+M067,2026-07-12,Preventive,None,Sanjay Gupta,Filter kit; O-ring,2.50,1700.00
+M068,2026-05-24,Preventive,None,Anil Kumar,Hydraulic oil,2.00,2650.00
+M068,2026-07-16,Preventive,None,Kavita Sharma,Lubricant; Wipe kit,1.00,2000.00
+M069,2026-05-27,Inspection,None,Divya Reddy,None,0.50,550.00
+M069,2026-07-20,Breakdown,Thermal shutdown,Arjun Nair,Thermal sensor; Fan,4.25,9750.00
+M070,2026-05-30,Preventive,None,Sanjay Gupta,Lubricant; Wipe kit,1.50,900.00
+M070,2026-07-24,Preventive,None,Priya Menon,Oil filter; Coolant,2.00,1100.00
+M071,2026-06-02,Inspection,None,Kavita Sharma,None,0.50,400.00
+M071,2026-07-28,Preventive,None,Karthik Rao,Air filter; Lubricant,2.50,1400.00
+M072,2026-06-05,Preventive,None,Arjun Nair,Oil filter; Coolant,1.00,1600.00
+M072,2026-08-01,Breakdown,Control board fault,Deepak Verma,PCB module,2.00,2500.00
+M073,2026-06-08,Inspection,None,Priya Menon,None,0.50,500.00
+M073,2026-08-05,Preventive,None,Sneha Iyer,Drive belt,1.50,2000.00
+M074,2026-06-11,Preventive,None,Karthik Rao,Grease cartridge,2.00,2300.00
+M074,2026-08-09,Preventive,None,Vikram Patel,Hydraulic oil,2.00,2300.00
+M075,2026-06-14,Inspection,None,Deepak Verma,None,0.50,350.00
+M075,2026-08-13,Breakdown,Servo alarm,Rohan Das,Encoder cable,4.25,6850.00
+M075,2026-09-02,Breakdown,Conveyor jam,Deepak Verma,Drive belt; Roller,3.50,4800.00
+M075,2026-10-02,Breakdown,Overcurrent trip,Rohan Das,Contactor; Fuse,4.00,6200.00
+M076,2026-06-17,Preventive,None,Sneha Iyer,Hydraulic oil,1.50,3000.00
+M076,2026-08-17,Preventive,None,Meera Joshi,Lubricant; Wipe kit,1.00,1400.00
+M077,2026-06-20,Inspection,None,Vikram Patel,None,0.50,450.00
+M077,2026-08-21,Preventive,None,Anil Kumar,Bearing grease; Seal kit,1.50,1700.00
+M078,2026-06-23,Preventive,None,Rohan Das,Lubricant; Wipe kit,1.00,1250.00
+M078,2026-08-25,Breakdown,Oil pressure drop,Divya Reddy,Oil pump; Gasket,2.00,11200.00
+M079,2026-06-26,Inspection,None,Meera Joshi,None,0.50,550.00
+M079,2026-08-29,Preventive,None,Sanjay Gupta,Air filter; Lubricant,2.50,2300.00
+M080,2025-11-01,Preventive,None,Anil Kumar,Oil filter; Coolant,2.00,1950.00
+M080,2026-01-05,Preventive,None,Kavita Sharma,Grease cartridge,1.00,1100.00
+M081,2025-11-04,Inspection,None,Divya Reddy,None,0.50,400.00
+M081,2026-01-09,Breakdown,Pneumatic leak,Arjun Nair,Solenoid valve; O-ring,4.25,3950.00
+M082,2025-11-07,Preventive,None,Sanjay Gupta,Grease cartridge,1.50,2650.00
+M082,2026-01-13,Preventive,None,Priya Menon,Hydraulic oil,2.00,1700.00
+M083,2025-11-10,Inspection,None,Kavita Sharma,None,0.50,500.00
+M083,2026-01-17,Preventive,None,Karthik Rao,Filter kit; O-ring,2.50,2000.00
+M084,2025-11-13,Preventive,None,Arjun Nair,Hydraulic oil,1.00,900.00
+M084,2026-01-21,Breakdown,Coolant leak,Deepak Verma,Hose clamp; Coolant hose,2.00,8300.00
+M085,2025-11-16,Inspection,None,Priya Menon,None,0.50,350.00
+M085,2026-01-25,Preventive,None,Sneha Iyer,Bearing grease; Seal kit,1.50,1100.00
+M086,2025-11-19,Preventive,None,Karthik Rao,Lubricant; Wipe kit,2.00,1600.00
+M086,2026-01-29,Preventive,None,Vikram Patel,Oil filter; Coolant,2.00,1400.00
+M087,2025-11-22,Inspection,None,Deepak Verma,None,0.50,450.00
+M087,2026-02-02,Breakdown,Overcurrent trip,Rohan Das,Contactor; Fuse,4.25,12650.00
+M088,2025-11-25,Preventive,None,Sneha Iyer,Oil filter; Coolant,1.50,2300.00
+M088,2026-02-06,Preventive,None,Meera Joshi,Grease cartridge,1.00,2000.00
+M089,2025-11-28,Inspection,None,Vikram Patel,None,0.50,550.00
+M089,2026-02-10,Preventive,None,Anil Kumar,Drive belt,1.50,2300.00
+M090,2025-12-01,Preventive,None,Rohan Das,Grease cartridge,1.00,3000.00
+M090,2026-02-14,Breakdown,Spindle vibration,Divya Reddy,Spindle bearing; Grease,2.00,5400.00
+M091,2025-12-04,Inspection,None,Meera Joshi,None,0.50,400.00
+M091,2026-02-18,Preventive,None,Sanjay Gupta,Filter kit; O-ring,2.50,1400.00
+M092,2025-12-07,Preventive,None,Anil Kumar,Hydraulic oil,2.00,1250.00
+M092,2026-02-22,Preventive,None,Kavita Sharma,Lubricant; Wipe kit,1.00,1700.00
+M093,2025-12-10,Inspection,None,Divya Reddy,None,0.50,500.00
+M093,2026-02-26,Breakdown,Gearbox noise,Arjun Nair,Gear set; Oil seal,4.25,9750.00
+M094,2025-12-13,Preventive,None,Sanjay Gupta,Lubricant; Wipe kit,1.50,1950.00
+M094,2026-03-02,Preventive,None,Priya Menon,Oil filter; Coolant,2.00,2300.00
+M095,2025-12-16,Inspection,None,Kavita Sharma,None,0.50,350.00
+M095,2026-03-06,Preventive,None,Karthik Rao,Air filter; Lubricant,2.50,1100.00
+M096,2025-12-19,Preventive,None,Arjun Nair,Oil filter; Coolant,1.00,2650.00
+M096,2026-03-10,Breakdown,Conveyor jam,Deepak Verma,Drive belt; Roller,2.00,2500.00
+M097,2025-12-22,Inspection,None,Priya Menon,None,0.50,450.00
+M097,2026-03-14,Preventive,None,Sneha Iyer,Drive belt,1.50,1700.00
+M098,2025-12-25,Preventive,None,Karthik Rao,Grease cartridge,2.00,900.00
+M098,2026-03-18,Preventive,None,Vikram Patel,Hydraulic oil,2.00,2000.00
+M099,2025-12-28,Inspection,None,Deepak Verma,None,0.50,550.00
+M099,2026-03-22,Breakdown,Thermal shutdown,Rohan Das,Thermal sensor; Fan,4.25,6850.00
+M100,2025-12-31,Preventive,None,Sneha Iyer,Hydraulic oil,1.50,1600.00
+M100,2026-03-26,Preventive,None,Meera Joshi,Lubricant; Wipe kit,1.00,1100.00
