@@ -1,0 +1,28 @@
+dataset_size,operation,unit,doubly_linked_list,singly_linked_list
+1000,Append (N records),ms,0.2085,0.2153
+1000,Insert recent backdated (200x),ms,0.0673,1.1752
+1000,Insert old backdated (200x),ms,1.2172,0.0616
+1000,Delete by record ID (200x),ms,0.4364,0.4898
+1000,"Latest lookup (100,000x)",ms,6.8275,7.574
+1000,Forward traversal (N),ms,0.0488,0.0473
+1000,Backward traversal (N),ms,0.0186,0.0198
+1000,Memory (nodes only),KiB,203.125,195.3125
+1000,Backward traversal extra temp memory,KiB,0.0,7.8125
+10000,Append (N records),ms,1.0917,0.9503
+10000,Insert recent backdated (200x),ms,0.2523,15.8687
+10000,Insert old backdated (200x),ms,18.9896,0.3207
+10000,Delete by record ID (200x),ms,9.5438,9.2895
+10000,"Latest lookup (100,000x)",ms,3.9821,4.8652
+10000,Forward traversal (N),ms,0.3167,0.2924
+10000,Backward traversal (N),ms,0.2217,0.4158
+10000,Memory (nodes only),KiB,2031.25,1953.125
+10000,Backward traversal extra temp memory,KiB,0.0,78.125
+100000,Append (N records),ms,10.1534,10.5961
+100000,Insert recent backdated (200x),ms,2.9637,401.6925
+100000,Insert old backdated (200x),ms,435.7555,3.1406
+100000,Delete by record ID (200x),ms,266.2328,285.628
+100000,"Latest lookup (100,000x)",ms,4.1608,4.197
+100000,Forward traversal (N),ms,3.0679,3.1802
+100000,Backward traversal (N),ms,2.2504,4.7368
+100000,Memory (nodes only),KiB,20312.5,19531.25
+100000,Backward traversal extra temp memory,KiB,0.0,781.25

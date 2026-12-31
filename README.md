@@ -1,5 +1,9 @@
 # Machine Maintenance History (Q12)
 
+- **Student Name:** Abraham Albert R
+- **Register Number:** 310625104601
+- **Section:** C
+
 A C++17 console application for tracking chronological maintenance records across **100 factory machines** (`M001` to `M100`) using hand-written **doubly linked lists** and a comparison **singly linked list** (no `std::list`, `std::forward_list`, `std::vector`, or `std::map` for record storage).
 
 ## Features
@@ -68,4 +72,9 @@ Defined in `include/record.hpp`:
 
 ## Documentation
 
-See [docs/report.md](docs/report.md) for the full design rationale, pseudocode, complexity analysis, test results, real benchmark measurements, limitations, and industrial relevance.
+See [docs/report.md](docs/report.md) for the full design rationale, pseudocode, complexity analysis, test results, real benchmark measurements, comparison graph (`docs/benchmark_graph.png`), limitations, and industrial relevance. Benchmark CSV is saved at [reports/benchmark_results.csv](reports/benchmark_results.csv).
+
+**Latest Benchmark Highlights (`N = 100,000`, median of 5 runs):**
+- Recent backdated insert (200x): Doubly `2.9637 ms` vs Singly `401.6925 ms` (**~135.5x faster**)
+- Old backdated insert (200x): Singly `3.1406 ms` vs Doubly `435.7555 ms` (**~138.7x faster**)
+- Backward traversal (N): Doubly `2.2504 ms` (`0 B` extra) vs Singly `4.7368 ms` (**~2.1x faster**, saves `781.25 KiB` temp buffer)
